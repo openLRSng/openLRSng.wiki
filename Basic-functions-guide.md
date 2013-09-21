@@ -19,8 +19,11 @@ receiver’s behaviour is to keep outputting the last information it received. T
 LED information
 ---------------
 Transmitter
+
 The green LED will flash constantly under normal operation. The red LED will illuminate to indicate a loss of
 signal from the controller, a lost packet from the receiver (if telemetry is enabled), a problem with the radio, or when failsafe information is set.
+
 Receiver
+
 The green LED will flash constantly under normal operation. The red LED will illuminate to indicate a loss of
 signal from the transmitter, a problem with the radio, or when failsafe information is set.
