@@ -8,10 +8,10 @@ Fortunately, the other components on the receivers and transmitters are tolerant
 module is replaceable if you damage it.
 
 
-* ### [General Hardware Information](wiki/Hardware-Guide)
+* [General Hardware Information](wiki/Hardware-Guide)
 
-* ### [Connecting hardware to a computer](wiki/Connection-Guide)
+* [Connecting hardware to a computer](wiki/Connection-Guide)
 
-* ### [How to flash (software updates)](wiki/Flashing-Guide)
+* [How to flash (software updates)](wiki/Flashing-Guide)
 
-* ### [How to configure settings](wiki/Settings-Guide)
+* [How to configure settings](wiki/Settings-Guide)
