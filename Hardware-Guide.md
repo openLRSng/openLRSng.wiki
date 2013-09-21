@@ -1,3 +1,17 @@
+General information on hardware
+===============================
+The following hardware is compatible with openLRSng:
+
+* Flytron openLRS M2/M3 TX / OrangeRX UHF TX unit
+* Flytron openLRS RX v2 / OrangeRX UHF RX / HawkEye openLRS RX
+* openLRSngTX (and its derivatives)
+* DTFUHF 4ch RX
+* DTFUHF DeluxeTX
+
+All TX/RXs above are compatible with each other as well.
+
+Note that some RXs can also be used as TXs with some additional hardware setup.
+
 General information on inputs / outputs
 =======================================
 Servo channel outputs
