@@ -1,6 +1,6 @@
 1. Connect your device to the computer as shown in the [Connection Guide](Connection-Guide). Find the COM-port associated with the device.
 
-2. Open cTn's configurator for Google Chrome and select the COM-port from the Serial Port menu. If you plugged in your USBserial adapter after starting the configurator, click refresh to update the list of detected COM-ports, or click Disconnect if the configurator has auto-connected. Don’t click on Connect: click on Start Firmware Flasher.
+2. Open cTn's configurator for Google Chrome [(download it here)](http://goo.gl/iX7dJx) and select the COM-port from the Serial Port menu. If you plugged in your USBserial adapter after starting the configurator, click refresh to update the list of detected COM-ports, or click Disconnect if the configurator has auto-connected. Don’t click on Connect: click on Start Firmware Flasher.
 
 3. Select the hardware you are flashing. Note that some receivers can also be flashed with transmitter firmware, allowing them to be used as transmitters with some additional components.
 
