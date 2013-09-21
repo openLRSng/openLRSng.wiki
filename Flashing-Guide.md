@@ -37,9 +37,9 @@ Drivers
 **_DeluxeTX_**
 
 This device requires drivers for Arduino Leonardo. The simplest way to install these drivers on Windows is to install the Arduino Enhanced Release which is found [here](http://forum.arduino.cc/index.php?PHPSESSID=5d21kvovmjdpn335una5dud6d2&topic=118440.0). Download and install the "Recommended Main Package"
-<dl>
-<dt>CP2102</dt>
-<dd>[Manufacturer's driver download page](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx)</dd>
-<dt>FTDI</dt>
-<dd>[Manufacturer's driver download page](http://www.ftdichip.com/Drivers/VCP.htm)</dd>
-</dl>
+
+**_CP2102_**
+[Manufacturer's driver download page](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx)
+
+_**FTDI**_
+[Manufacturer's driver download page](http://www.ftdichip.com/Drivers/VCP.htm)
