@@ -1,3 +1,5 @@
+An overview of openLRSng functions that do not require being connected to a computer.
+
 Binding
 -------
 Hold down the bind button while connecting power to the transmitter. Once the transmitter beeps once, release
