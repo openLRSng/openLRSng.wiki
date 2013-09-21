@@ -1,12 +1,22 @@
 General information on inputs / outputs
 =======================================
+Servo channel outputs
+---------------------
+Servo PWM outputs can be mapped to any port. The DTF UHF 4-channel receiver has 6 such ports and the Hobbyking/Flytron RX has 13 such ports. The "extra" ports are the TX/RX and SDA/SCL pins. RC channels can be reused: for example, you may have RC channel 1 output on two different pins at the same time.
 
+Special outputs
+---------------
+Other port configurations can only be mapped to one pin. These outputs include: High-frequency RSSI and LBEEP; serial TX and RX; i2c signals (SDA and SCL); and PPM.
 Receivers
 =========
 
 DTF UHF 4-channel
 -----------------
 ![4ch](http://openlrsng.github.io/images/4ch.png)
+
+Version 2 and newer RXs also have the RSSI filter onboard, to filter High-Frequency RSSI into 0-3.3V RSSI. Enable the filter by soldering these two pads together:
+
+![solder jumper](http://openlrsng.github.io/images/jumper.png)
 
 Hobbyking / Flytron 9-channel
 -----------------------------
