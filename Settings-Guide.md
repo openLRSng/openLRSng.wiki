@@ -76,3 +76,17 @@ These settings are set on each individual RX and stored in the RX's memory. The 
 <dt>Channel Output</dt>
 <dd>Set the outputs for each port in this menu.</dd>
 </dl>
+
+RSSI modes
+----------
+There are four different RSSI modes available in openLRSng. That's a lot!
+<dl>
+<dt>High-frequency RSSI pulse</dt>
+<dd>An 8kHz PWM signal is available on one pin. It is varied between 0-100% duty cycle to indicate RSSI.</dd>
+<dt>Analogue RSSI 0-3.3 volts</dt>
+<dd>The high-frequency signal above can be filtered to produce an analogue signal. On DTF UHF 4-channel receivers V2 and newer, the filter is on-board and can be enabled by soldering a jumper as seen in the [Hardware Guide](Hardware-Guide). An external filter can be made with a capacitor and resistor.</dd>
+<dt>LBEEP Audio Beep mode</dt>
+<dd>This will output a beep on a lost radio packet that continues until a valid packet is received. This output can be connected directly to the audio input of a video transmitter. Thus, instant audio feedback of the radio link quality is enabled.</dd>
+<dt>RSSI Injection into PPM</dt>
+<dd>An RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD. Note that this injection will replace that servo channel, or you can map this to an additional RC channel when in 8- or 12-channel mode, so RSSI will be on channel 9 or 13 and not overwrite a PPM channel you are using.</dd>
+</dl>
