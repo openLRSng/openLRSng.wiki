@@ -6,13 +6,11 @@ when you are connecting it to a computer for software updates. All receivers are
 
 Connecting a device with on-board USB
 -------------------------------------
-Simply plug in the USB port to your computer and ensure the correct drivers have been installed.
+Simply plug in the USB port to your computer and ensure the correct drivers have been installed. :)
 
 Connecting a device that requires a USB-Serial adapter
 ------------------------------------------------------
-
-
-If you are using a transmitter or receiver with built-in USB,  Drivers are listed at the bottom of this document. For all other hardware, connect your USB-Serial adapter to the computer and ensure the drivers have installed. Driver installation for USB-serial adapters is outside the scope of this manual but links to drivers for the most popular adapters are at the bottom of this document. Find the COM-port associated with the USB-serial adapter.
+Connect your USB-Serial adapter to the computer and ensure the drivers have installed. Driver installation for USB-serial adapters is outside the scope of this manual but links to drivers for the most popular adapters are at the bottom of this document. Find the COM-port associated with the USB-serial adapter.
 
 The following connections must be made to the USB-Serial adapter:
 * Ground
