@@ -1,5 +1,3 @@
-Welcome to the openLRSng wiki!
-
 ### **Important Warning!!!**
 
 The radio modules on all 100mW models are not 5 volt tolerant. If you connect 5 volt power to the programming
