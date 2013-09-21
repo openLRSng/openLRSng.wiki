@@ -33,9 +33,11 @@ Click the Flash Firmware button. If the flashing was unsuccessful, check to make
 
 Drivers
 -------
+
+_DeluxeTX_
+
+This device requires drivers for Arduino Leonardo. The simplest way to install these drivers on Windows is to install the Arduino Enhanced Release which is found [here](http://forum.arduino.cc/index.php?PHPSESSID=5d21kvovmjdpn335una5dud6d2&topic=118440.0). Download and install the "Recommended Main Package"
 <dl>
-<dt>DeluxeTX</dt>
-<dd>This device requires drivers for Arduino Leonardo. The simplest way to install these drivers on Windows is to install the Arduino Enhanced Release which is found [here](http://forum.arduino.cc/index.php?PHPSESSID=5d21kvovmjdpn335una5dud6d2&topic=118440.0). Download and install the "Recommended Main Package"</dd>
 <dt>CP2102</dt>
 <dd>[Manufacturer's driver download page](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx)</dd>
 <dt>FTDI</dt>
