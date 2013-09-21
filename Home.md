@@ -1,5 +1,7 @@
 Welcome to the openLRSng wiki!
 
-[test link to hardware page](wiki/Hardware-Guide)
+[General Hardware Information](wiki/Hardware-Guide)
 
-[test link to user guide](wiki/Users-Guide)
+[How to flash TX and RX (software updates)](wiki/Flashing-Guide)
+
+[How to configure TX and RX settings](wiki/Settings-Guide)
