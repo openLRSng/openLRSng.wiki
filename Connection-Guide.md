@@ -9,6 +9,8 @@ Simply plug in the USB port to your computer and ensure the correct drivers have
 
 Connecting a device that requires a USB-Serial adapter
 ------------------------------------------------------
+*5 volt warning:* The radio modules on all 100mW models are not 5 volt tolerant. If you connect 5 volt power to the programming headers, you may damage the radio module. Only connect a programming cable that provides 3.3 volt power. Fortunately, the other components on the receivers and transmitters are tolerant of 5 volts, and the radio module is replaceable if you damage it.
+
 Connect your USB-Serial adapter to the computer and ensure the drivers have installed. Driver installation for USB-serial adapters is outside the scope of this manual but links to drivers for the most popular adapters are at the bottom of this document.
 
 The following connections must be made between the device and USB-Serial adapter:
@@ -22,8 +24,6 @@ If you are flashing the device, an additional pin is required: (optional if simp
 The device will also require a power connection. Transmitters may be powered by the radio as normal, and receiver may be powered by a BEC on the servo pins as normal. If your USB-serial adapter provides 3.3 volts, you may connect that to the power pin on the programming header instead. (Note that Hawkeye transmitters must be powered by the radio)
 
 Please note that if you connect 5 volts to the programming header on 100mW transmitters / receivers that you will instantly destroy the hardware.
-
-Always ensure a suitable antenna is attached, even when connecting a receiver.
 
 Drivers
 -------
