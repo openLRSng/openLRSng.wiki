@@ -6,7 +6,7 @@ Servo PWM outputs can be mapped to any port. The DTF UHF 4-channel receiver has 
 
 Special outputs
 ---------------
-Other port configurations can only be mapped to one pin. These outputs include: High-frequency RSSI and LBEEP; serial TX and RX; i2c signals (SDA and SCL); and PPM.
+Other port configurations can only be mapped to one pin. These outputs include: High-frequency RSSI and LBEEP; serial TX and RX; i2c signals (SDA and SCL); and PPM. Similarly, analogue inputs can only be enabled on specific pins.
 Receivers
 =========
 
