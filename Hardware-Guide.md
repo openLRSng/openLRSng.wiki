@@ -2,9 +2,9 @@ General information on hardware
 ===============================
 The following hardware is compatible with openLRSng:
 
-* Flytron openLRS M2/M3 TX / OrangeRX UHF TX unit
-* Flytron openLRS RX v2 / OrangeRX UHF RX / HawkEye openLRS RX
-* openLRSngTX (and its derivatives)
+* Flytron M2/M3 TX / OrangeRX UHF TX unit
+* Flytron RX v2 / OrangeRX UHF RX / HawkEye RX
+* openLRSngTX (and its derivatives) / HawkEye TX
 * DTFUHF 4ch RX
 * DTFUHF DeluxeTX
 
