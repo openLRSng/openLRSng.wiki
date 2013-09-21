@@ -28,9 +28,7 @@ Please note that if you connect 5 volts to the programming header on 100mW trans
 Drivers
 -------
 
-**_DeluxeTX_**
-
-This device requires drivers for Arduino Leonardo. The simplest way to install these drivers on Windows is to install the Arduino Enhanced Release which is found [here](http://forum.arduino.cc/index.php?PHPSESSID=5d21kvovmjdpn335una5dud6d2&topic=118440.0). Download and install the "Recommended Main Package"
+**_DeluxeTX:_** This device requires drivers for Arduino Leonardo. The simplest way to install these drivers on Windows is to install the Arduino Enhanced Release which is found [here](http://forum.arduino.cc/index.php?PHPSESSID=5d21kvovmjdpn335una5dud6d2&topic=118440.0). Download and install the "Recommended Main Package"
 
 **_CP2102:_** [Manufacturer's driver download page](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx)
 
