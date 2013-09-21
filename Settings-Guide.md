@@ -84,7 +84,7 @@ There are four different RSSI modes available in openLRSng. That's a lot!
 <dt>High-frequency RSSI pulse</dt>
 <dd>An 8kHz PWM signal is available on one pin. It is varied between 0-100% duty cycle to indicate RSSI.</dd>
 <dt>Analogue RSSI 0-3.3 volts</dt>
-<dd>The high-frequency signal above can be filtered to produce an analogue signal. On DTF UHF 4-channel receivers V2 and newer, the filter is on-board and can be enabled by soldering a jumper as seen in the [Hardware Guide](Hardware-Guide). An external filter can be made with a capacitor and resistor.</dd>
+<dd>The high-frequency signal above can be filtered to produce an analogue signal. On DTF UHF 4-channel receivers V2 and newer, the filter is on-board and can be enabled by soldering a jumper as seen in the Hardware Guide. An external filter can be made with a capacitor and resistor.</dd>
 <dt>LBEEP Audio Beep mode</dt>
 <dd>This will output a beep on a lost radio packet that continues until a valid packet is received. This output can be connected directly to the audio input of a video transmitter. Thus, instant audio feedback of the radio link quality is enabled.</dd>
 <dt>RSSI Injection</dt>
