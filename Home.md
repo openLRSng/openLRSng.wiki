@@ -1,5 +1,7 @@
 * [General Hardware Information](wiki/Hardware-Guide)
 
+* [Basic functions - binding, failsafe, etc.](wiki/Basic-functions-guide)
+
 * [Connecting hardware to a computer](wiki/Connection-Guide)
 
 * [How to flash (software updates)](wiki/Flashing-Guide)
