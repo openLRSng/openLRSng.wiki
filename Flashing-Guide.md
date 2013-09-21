@@ -30,3 +30,14 @@ you’re doing.
 5.
 --
 Click the Flash Firmware button. If the flashing was unsuccessful, check to make sure the correct COM-port is selected, the pins have been connected properly (you may have to swap TX and RX, depending on your USB-serial adapter), the LEDs on the receiver are off for the duration of the flashing (indicating that the device is indeed being flashed), and that the device being flashed is being powered properly. Some 1-watt transmitters draw more power than a USB port can give; in this case the transmitter must be powered by a battery while flashing.
+
+Drivers
+-------
+<dl>
+<dt>DeluxeTX</dt>
+<dd>ff</dd>
+<dt>CP2102</dt>
+<dd>ff</dd>
+<dt>FTDI</dt>
+<dd>ff</dd>
+</dl>
