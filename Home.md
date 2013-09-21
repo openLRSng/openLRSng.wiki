@@ -4,7 +4,7 @@
 
 * [How to flash (software updates)](wiki/Flashing-Guide)
 
-* [How to configure settings](wiki/Settings-Guide)
+* [How to configure settings, and information on settings](wiki/Settings-Guide)
 
 Important Warnings!!!
 ---------------------
