@@ -1,6 +1,6 @@
 1.
 --
-Connect your device to the computer as shown in the [Connection Guide](Connection-Guide). Find the COM-port associated with the USB-serial adapter.
+Connect your device to the computer as shown in the [Connection Guide](Connection-Guide). Find the COM-port associated with the device.
 
 2.
 --
