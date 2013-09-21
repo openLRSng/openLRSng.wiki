@@ -4,6 +4,9 @@ Always attach an antenna.
 Never power on any receiver or transmitter for any reason without a suitable antenna attached. This includes
 when you are connecting it to a computer for software updates. All receivers are also capable of transmitting.
 
+
+
+
 Connecting a device with on-board USB
 -------------------------------------
 Simply plug in the USB port to your computer and ensure the correct drivers have been installed. :)
