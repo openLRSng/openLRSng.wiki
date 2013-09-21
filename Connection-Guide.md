@@ -1,11 +1,7 @@
 Always attach an antenna.
 =========================
-
 Never power on any receiver or transmitter for any reason without a suitable antenna attached. This includes
 when you are connecting it to a computer for software updates. All receivers are also capable of transmitting.
-
-
-
 
 Connecting a device with on-board USB
 -------------------------------------
@@ -13,12 +9,14 @@ Simply plug in the USB port to your computer and ensure the correct drivers have
 
 Connecting a device that requires a USB-Serial adapter
 ------------------------------------------------------
-Connect your USB-Serial adapter to the computer and ensure the drivers have installed. Driver installation for USB-serial adapters is outside the scope of this manual but links to drivers for the most popular adapters are at the bottom of this document. Find the COM-port associated with the USB-serial adapter.
+Connect your USB-Serial adapter to the computer and ensure the drivers have installed. Driver installation for USB-serial adapters is outside the scope of this manual but links to drivers for the most popular adapters are at the bottom of this document.
 
-The following connections must be made to the USB-Serial adapter:
+The following connections must be made between the device and USB-Serial adapter:
 * Ground
 * TX
 * RX
+
+If you are flashing the device, an additional pin is required: (optional if simply changing settings)
 * DTR
 
 The device will also require a power connection. Transmitters may be powered by the radio as normal, and receiver may be powered by a BEC on the servo pins as normal. If your USB-serial adapter provides 3.3 volts, you may connect that to the power pin on the programming header instead. (Note that Hawkeye transmitters must be powered by the radio)
