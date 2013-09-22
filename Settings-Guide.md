@@ -10,7 +10,7 @@ How to get into the transmitter settings menu
 How to get into the receiver settings menu
 ------------------------------------------
 
-Note that RX settings are done wirelessly. Your receiver does not need to be connected to the computer to adjust settings. No PWM or PWM will be output by the RX while in configuration mode.
+Note that RX settings are done wirelessly. Your receiver does not need to be connected to the computer to adjust settings. No PWM or PPM will be output by the RX while in configuration mode.
 
 1. Connect to the transmitter as above and ensure you are in the transmitter settings tab.
 
@@ -66,7 +66,7 @@ These settings are set on each individual RX and stored in the RX's memory. The 
 <dt>Stop PWM on failsafe</dt>
 <dd>Completely disable PWM outputs on failsafe.</dd>
 <dt>Stop PPM on failsafe</dt>
-<dd>Completely stop PPM outputs on failsafe.</dd>
+<dd>Completely disable PPM outputs on failsafe.</dd>
 <dt>Beacon frequency</dt>
 <dd>If this option is enabled a tone is transmitted on the selected frequency that can be picked up using a common FRS, PMR or amateur radio walkie-talkie to aid finding a lost airplane or helicopter. Five tones are sent of descending transmit power to help you zero in on its location. The beacon is sent after failsafe has been activated.</dd>
 <dt>Beacon interval</dt>
