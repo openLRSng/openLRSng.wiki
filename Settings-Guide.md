@@ -88,5 +88,5 @@ There are four different RSSI modes available in openLRSng. That's a lot!
 <dt>LBEEP Audio Beep mode</dt>
 <dd>This will output a beep on a lost radio packet that continues until a valid packet is received. This output can be connected directly to the audio input of a video transmitter. Thus, instant audio feedback of the radio link quality is enabled.</dd>
 <dt>RSSI Injection</dt>
-<dd>An RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD. Note that this injection will replace that servo channel, or you can map this to an additional RC channel when in 8- or 12-channel mode, so RSSI will be on channel 9 or 13 and not overwrite a PPM channel you are using.</dd>
+<dd>A RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD with 50kHz servo-pwm. Note that this injection will replace that servo channel, or you can map this to an additional RC channel when in 8- or 12-channel mode, so RSSI will be on channel 9 or 13 and not overwrite a PPM channel you are using.</dd>
 </dl>
