@@ -50,6 +50,9 @@ These settings are set on the transmitter and sent to the receiver during bind. 
 Receiver Settings
 -----------------
 These settings are set on each individual RX and stored in the RX's memory. The RX will keep these settings until they are changed or erased during a software update.
+
+PPM output is available on one pin. It can be enabled by setting the correct Port to output PPM. High-frequency RSSI / LBEEP is also available on one pin and is enabled the same way.
+
 <dl>
 <dt>Minimum PPM sync time</dt>
 <dd>The minimum time between PPM frames on the PPM output. The default value works fine for many systems but fickle systems such as Ardupilot require a longer sync time.</dd>
