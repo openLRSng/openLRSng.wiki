@@ -51,7 +51,7 @@ Receiver Settings
 -----------------
 These settings are set on each individual RX and stored in the RX's memory. The RX will keep these settings until they are changed or erased during a software update.
 
-PPM output is available on one pin. It can be enabled by setting the correct Port to output PPM. High-frequency RSSI / LBEEP is also available on one pin and is enabled the same way.
+PPM output is available on one pin. It can be enabled by setting the correct port to output PPM. High-frequency RSSI / LBEEP is also available on one pin and is enabled the same way. See the [Hardware Guide](Hardware-Guide) to find the correct port for your receiver.
 
 <dl>
 <dt>Minimum PPM sync time</dt>
