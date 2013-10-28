@@ -16,7 +16,9 @@ for about 5 seconds until the transmitter begins to beep slowly, then release th
 Setting failsafe
 ----------------
 Failsafe information is stored in the eeprom of each receiver. If failsafe information has not been set, the
-receiver’s behaviour is to keep outputting the last information it received. To set failsafe controls to a specific position, turn on a bound transmitter and receiver pair, hold the controls in the failsafe position, and hold down the bind button until the transmitter beeps and the red LED flashes on both the receiver and transmitter. Failsafe information is now set. Always test failsafe operation BEFORE you need to rely on it.
+receiver’s behaviour is to keep outputting the last information it received. If the RX stops getting information from the TX for a set duration the failsafe servo positions are loaded.
+
+To set failsafe controls to a specific position, turn on a bound transmitter and receiver pair, hold the controls in the failsafe position, and hold down the bind button until the transmitter beeps and the red LED flashes on both the receiver and transmitter. Failsafe information is now set. Always test failsafe operation BEFORE you need to rely on it.
 
 LED information
 ---------------
