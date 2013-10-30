@@ -1,4 +1,4 @@
-1. Connect your device to the computer as shown in the [Connection Guide](Connection-Guide). Find the COM-port associated with the device.
+1. Connect your device to the computer as shown in the [Computer Connection Guide](Computer-Connection-Guide). Find the COM-port associated with the device.
 
 2. Open cTn's configurator for Google Chrome [(download it here)](http://goo.gl/iX7dJx) and select the COM-port from the menu. If you plugged in your USB-serial adapter after starting the configurator, click refresh to update the list of detected COM-ports, or click Disconnect if the configurator has auto-connected. Don’t click on Connect. Click on Start Firmware Flasher.
 
