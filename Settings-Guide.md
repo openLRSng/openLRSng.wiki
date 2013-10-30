@@ -3,7 +3,7 @@ How to get into the transmitter settings menu
 
 1. Start the Google Chrome configurator. [(download it here)](http://goo.gl/iX7dJx)
 
-2. Connect your transmitter to the computer as shown in the [Connection Guide](Connection-Guide).
+2. Connect your transmitter to the computer as shown in the ["Connecting to a computer guide"](Connecting-to-a-computer).
 
 3. The configurator should auto-connect to the transmitter and open the settings page.
 
