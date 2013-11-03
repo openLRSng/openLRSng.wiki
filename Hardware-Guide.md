@@ -32,6 +32,8 @@ Version 2 and newer RXs also have the RSSI filter onboard, to filter High-Freque
 
 ![solder jumper](http://openlrsng.github.io/images/jumper.png)
 
-Hobbyking / Flytron 9-channel
+Hawkeye / Hobbyking / Flytron 9-channel
 -----------------------------
+![Hawkeye RX](http://openlrsng.github.io/images/Hawkeye9ch.png)
+
 ![HK rx](http://openlrsng.github.io/images/hk.png)
