@@ -8,6 +8,8 @@
 
 * [How to configure settings, and information on settings](wiki/Settings-Guide)
 
+* [Guide to using the Telemetry features (2-way radio)](wiki/Telemetry-guide)
+
 Important Warnings!!!
 ---------------------
 
