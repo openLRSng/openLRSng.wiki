@@ -8,6 +8,16 @@ the bind button. The transmitter will begin to beep 5 times per second and the r
 Connect your receiver to power. After a moment, both the red and green LEDs should stay lit constantly and
 the transmitter will stop beeping. The receiver is now bound and all binding and transmitter information has been sent to the receiver. To bind additional receivers without restarting the transmitter, press the bind button momentarily and the transmitter will begin to beep again.
 
+There are three bind modes:
+### Release button after 1st beep ( hold for < 5 seconds )
+Regular bind mode.
+
+### Release button during 2nd beep ( hold for 5 - 10 seconds )
+Randomize the TX unique code and hop channels. This makes your TX unique but keeps settings related to telemetry etc.
+
+### Release button while TX is beeping ( hold for 10+ seconds )
+Reset all values to default. All settings are restored as if you had just flashed the TX. The unique code and hop channels are also randomized.
+
 Randomizing
 -----------
 Hold down the bind button while connecting power to the transmitter. Continue holding down the bind button
