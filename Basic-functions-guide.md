@@ -10,7 +10,7 @@ the transmitter will stop beeping. The receiver is now bound and all binding and
 
 There are three bind modes:
 <dl>
-<dt>Release button after 1st beep ( hold for \< 5 seconds )</dt>
+<dt>Release button after 1st beep ( hold for &lt; 5 seconds )</dt>
 <dd>Regular bind mode.</dd>
 
 <dt>Release button during 2nd beep ( hold for 5 - 10 seconds )</dt>
