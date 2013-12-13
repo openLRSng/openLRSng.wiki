@@ -21,4 +21,4 @@ In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). I
 
 # Modification instructions and adapters
 ## HawkEye deluxeTX Taranis adapter circuit (adapter wire)
-![dTX to Taranis adapter cable schematic]()
+![dTX to Taranis adapter cable schematic](https://github.com/openLRSng/openlrsng.github.com/raw/master/images/dtx_taranis_adapter.png)
