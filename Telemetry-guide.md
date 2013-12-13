@@ -1,18 +1,24 @@
 This page is incomplete (obviously)
 
--Telemetry modes
+# Telemetry modes
 
---Frsky
+## Passthru
+In this mode data inputted on the serial port on TX is outputted on RX and vice versa. It should be noted that the amount of data passed thru is limited by the radiolink, if the radiolink capacity is exceeded data will be silently dropped. Approximate speed that data can be passed thru can be caluculated from refresh rate as it is possible to pass 8 bytes of data in each telemetry packet from RX to TX, TX->RX rate is half of that since every other packet is used by servo values.
 
---Smartport
+## Smartport
+This mode is compatible with FrSky Taranis, currently it only supports RSSI and two analog sensors from RX. It should be noted that FrSky uses inverted serial levels and thus a invertter is needed between openLRSng module and Taranis.
 
---Passthru
+## FrSky
+In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). It should be noted that FrSky uses inverted serial levels and thus invertters may be needed to convert the serial signal.
 
-
--Connections
+# Connections
 
 --RX
 
 --TX
 
 ![Telemetry inverter](http://openlrsng.github.io/images/TelemetryInverter.jpg)
+
+# Modification instructions and adapters
+## HawkEye deluxeTX Taranis adapter circuit (adapter wire)
+![dTX to Taranis adapter cable schematic]()
