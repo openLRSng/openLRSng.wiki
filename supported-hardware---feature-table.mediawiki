@@ -1,6 +1,6 @@
 Transmitter hardware
 {|
-!Name!!Type(no)||PPM input by timer||output power (unmodified)||integrated RF filter||integrated USB
+! Name || Type(no) || PPM input by timer || output power (unmodified) || integrated RF filter || integrated USB
 |-
 |Hawkeye openLRSng (JR/Futaba) || 4 || yes || 400-800mW || - || no
 |-
