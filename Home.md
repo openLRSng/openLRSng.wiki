@@ -10,7 +10,7 @@
 
 * [Guide to using the Telemetry features (2-way radio)](wiki/Telemetry-guide)
 
-* [Feature comparison of supported hardware](Wiki/supported-hardware---feature-table)
+* [Feature comparison of supported hardware](wiki/supported-hardware---feature-table)
 
 Important Warnings!!!
 ---------------------
