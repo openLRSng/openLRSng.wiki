@@ -1,10 +1,10 @@
 Transmitter hardware
 {|
-!Name!!Type(no)!!PPM input by timer!!output power (unmodified)!!integrated lowpass filtter||integrated USB
+!Name!!HWType(no)!!PPM input by timer!!output power (unmodified)!!integrated RF filter||integrated USB
 |-
 |Hawkeye openLRSng (JR/Futaba) || 4 || yes || 400-800mW || - || no
 |-
-|Hawkeye/DTFUHD deluxe TX || 6 || yes || 400-800mW || 490MHz || yes
+|Hawkeye/DTFUHF deluxe TX || 6 || yes || 400-800mW || 490MHz || yes
 |-
 |OrangeRX openLRS / Flytron M2 (100mW) || 2 || no || 1.2-100mW || - || no
 |-
@@ -16,5 +16,5 @@ Transmitter hardware
 |-
 |Hawkeye 9ch RX (black) || 3 || yes || 1.2-100mW || 490MHz || no
 |-
-|Hawkeye/DTFUH 6(/4)ch || 5 || yes || 1.2-100mW || 490MHz || no
+|Hawkeye/DTFUHF 6(/4)ch || 5 || yes || 1.2-100mW || 490MHz || no
 |}
