@@ -1,4 +1,4 @@
-!Transmitter hardware
+== Transmitter hardware ==
 {|
 ! Name !! Hardware type(no) !! PPM input by timer !! output power (unmodified) !! integrated RF lowpass filter !! integrated USB
 |-
@@ -18,8 +18,7 @@
 |-
 |Hawkeye/DTFUHF 6(/4)ch || 5 || yes || 1.2-100mW || 490MHz || no
 |}
-
-!Receiver hardware
+== Receiver hardware ==
 {|
 ! Name !! Hardware type(no) !! output power (unmodified) !! integrated RF lowpass filter !! max PWM outputs !! improved power filtering
 |-
