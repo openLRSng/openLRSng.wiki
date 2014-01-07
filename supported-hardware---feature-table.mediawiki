@@ -22,6 +22,7 @@ Transmitter hardware
 Receiver hardware
 {|
 ! Name !! Hardware type(no) !! output power (unmodified) !! integrated RF lowpass filter || max PWM outs
+|-
 |OrangeRX/Flytron 9ch RX || 3 || 1.2-100mW || - || 13
 |-
 |Hawkeye 9ch RX (blue) || 3 || 1.2-100mW || - || 13
