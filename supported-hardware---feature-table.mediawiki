@@ -21,13 +21,13 @@ Transmitter hardware
 
 Receiver hardware
 {|
-! Name !! Hardware type(no) !! output power (unmodified) !! integrated RF lowpass filter || max PWM outs
+! Name !! Hardware type(no) !! output power (unmodified) !! integrated RF lowpass filter || max PWM outs !! improved power filttering !! 
 |-
-|OrangeRX/Flytron 9ch RX || 3 || 1.2-100mW || - || 13
+|OrangeRX/Flytron 9ch RX || 3 || 1.2-100mW || - || 13 || no
 |-
-|Hawkeye 9ch RX (blue) || 3 || 1.2-100mW || - || 13
+|Hawkeye 9ch RX (blue) || 3 || 1.2-100mW || - || 13 || yes
 |-
-|Hawkeye 9ch RX (black) || 3 || 1.2-100mW || 490MHz || 13
+|Hawkeye 9ch RX (black) || 3 || 1.2-100mW || 490MHz || 13 || yes
 |-
-|Hawkeye/DTFUHF 6(/4)ch || 5 || 1.2-100mW || 490MHz || 8
+|Hawkeye/DTFUHF 6(/4)ch || 5 || 1.2-100mW || 490MHz || 8 || yes
 |}
