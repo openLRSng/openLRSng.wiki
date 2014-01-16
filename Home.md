@@ -10,6 +10,8 @@
 
 * [Guide to using the Telemetry features (2-way radio)](wiki/Telemetry-guide)
 
+* [Using LBEEP (link loss beep over FPV audio)](wiki/Using-the-LBEEP-feature)
+
 * [Feature comparison of supported hardware](wiki/supported-hardware---feature-table)
 
 Important Warnings!!!
