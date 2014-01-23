@@ -12,6 +12,8 @@
 
 * [Using LBEEP (link loss beep over FPV audio)](wiki/Using-the-LBEEP-feature)
 
+* [Using two RX:s for diversity (EXPERIMENTAL)](wiki/Diversity)
+
 * [Feature comparison of supported hardware](wiki/supported-hardware---feature-table)
 
 Important Warnings!!!
