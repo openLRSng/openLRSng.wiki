@@ -12,10 +12,16 @@ you’re doing.
 ## Hardware specific notes
 ### Hawkeye 1W JR/Futaba modules
 Easiest method to flash these units is to use 3v3 CP2102/FTDI adapter connected to the (1x6) serial header with following procedure.
+
 1. Plug the module into the radio and connect the serial to it but have it off USB
+
 2. Turn radio on
+
 3. plug in USB to PC
+
 4. unplug the module from the Radio
+
 5. Flash using the configurator
+
 Same procedure can be used when connecing it for configuration.
 For convinience cut a hole on the backside of the module box so that the serial header can be accessed without opening the module.
