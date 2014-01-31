@@ -17,7 +17,7 @@ There are three bind modes:
 <dd>Randomize the TX unique code and hop channels. This makes your TX unique but keeps settings related to telemetry etc.</dd>
 
 <dt>Release button while TX is beeping ( hold for 10+ seconds )</dt>
-<dd>Reset all values to default. All settings are restored as if you had just flashed the TX. The unique code and hop channels are also randomized.</dd>
+<dd>Switches the active profile. There are four profile slots and the active profile is indicated by the short beeps on startup.</dd>
 </dl>
 
 Randomizing
