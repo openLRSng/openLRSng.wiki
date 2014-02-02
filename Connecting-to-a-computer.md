@@ -28,7 +28,7 @@ The device will also require a power connection. Transmitters may be powered by 
 Drivers
 -------
 
-**_DeluxeTX:_** This device requires drivers for Arduino Leonardo. The simplest way to install these drivers on Windows is to install the latest version of Arduino which is found [here](http://arduino.cc/en/Main/Software#toc3). Download and install the release appropriate for your platform.
+**_DeluxeTX:_** This device requires drivers for Arduino Leonardo. The simplest way to install these drivers on Windows is to install the latest version of Arduino which is found [here](http://arduino.cc/en/Main/Software#toc3). Download and install the release appropriate for your platform. At the time of writing, version 1.5.5 Beta is the latest release.
 
 **_CP2102:_** [Manufacturer's driver download page](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx)
 
