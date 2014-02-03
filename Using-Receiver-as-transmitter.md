@@ -23,4 +23,7 @@ As all openLRS receivers are capable of transmission they can be used as 100mW t
     output6 - GREEN led (between signal and ground, duplicates onboard LED)
 
 ## Power considerations
-As the receivers have fairly small voltage regulator it is not recommended to power them with more than 6V or so. Use a BEC to preregulate voltage to 5/6V before feeding to RX module (via servo connectors) 
+As the receivers have fairly small voltage regulator it is not recommended to power them with more than 6V or so. Use a BEC to preregulate voltage to 5/6V before feeding to RX module (via servo connectors)
+
+## Connecting buzzers
+As the outputs have resistors on them it is necessary to have a transistor driver to be able to drive buzzers/speaker.
