@@ -14,6 +14,8 @@
 
 * [Using two RX:s for diversity (EXPERIMENTAL)](wiki/Diversity)
 
+* [Using receivers as transmitters](wiki/Using-Receiver-as-transmitter)
+
 * [Feature comparison of supported hardware](wiki/supported-hardware---feature-table)
 
 Important Warnings!!!
