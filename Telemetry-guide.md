@@ -13,10 +13,11 @@ In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). I
 
 # Connections
 
---RX
-
---TX
-
+Simple one transistor inverter, can be used for converttingfrsky&smartport signals between
+* hub/hubless senros to openLRS RX
+* openLRS TX to FLD02
+* openLRS TX & Taranis
+* etc.
 ![Telemetry inverter](http://openlrsng.github.io/images/TelemetryInverter.jpg)
 
 # Modification instructions and adapters
