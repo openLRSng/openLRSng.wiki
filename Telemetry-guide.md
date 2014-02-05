@@ -20,6 +20,7 @@ Simple one transistor inverter, can be used for converttingfrsky&smartport signa
 * etc.
 
 ![Telemetry inverter](http://openlrsng.github.io/images/TelemetryInverter.jpg)
+
 Transistor can be virtually any small signal NPN, e.g. BC547, 2n2222
  
 # Modification instructions and adapters
