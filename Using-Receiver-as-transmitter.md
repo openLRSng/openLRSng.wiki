@@ -25,5 +25,11 @@ As all openLRS receivers are capable of transmission they can be used as 100mW t
 ## Power considerations
 As the receivers have fairly small voltage regulator it is not recommended to power them with more than 6V or so. Use a BEC to preregulate voltage to 5/6V before feeding to RX module (via servo connectors)
 
+## Bind button
+A normal single contact non locking push button should be used, as pullup is provided internally the button goes between GND and signal pin.
+
 ## Connecting buzzers
-As the outputs have resistors on them it is necessary to have a transistor driver to be able to drive buzzers/speaker.
+As the outputs have resistors on them it is necessary to have a transistor driver to be able to drive buzzer/speaker.
+
+## external LEDs
+LED outputs are duplicated on IO pins to allow easily mount LEDs in visible location. There is 1kOhm resistors thus very limited current is provided so LEDs should be high efficiency ones (ultrabright).
