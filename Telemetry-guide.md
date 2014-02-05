@@ -1,5 +1,8 @@
 This page is incomplete (obviously)
 
+# Note on asymmetric linkpower (1W TX vs 100mW RX)
+When 1W TX module is used with 100mW RXs the range for telemetry is limited by the 100mW power of the RX. As TX side has more power (5 - 10 times) there is fairly large window where control is not affected while telemetry is totally lost.
+
 # Telemetry modes
 
 ## Passthru
