@@ -1,7 +1,7 @@
 '''NOTE: this feature is experimental and should be used with care'''
 
 1. Set up modules
-* Install custom firmware from http://openlrsng.org/beta/v3.5.3_diversity/
+* Install custom beta firmware from http://openlrsng.org/beta/ (grab the latest)
 * Use RX configurator to enable SCL and SDA outputs (from pinconfig)
 * Enable the "slave mode" flag on one of the two receivers (the one going to be the slave)
 2. Connecting master and slave
