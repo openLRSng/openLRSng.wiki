@@ -18,6 +18,8 @@
 
 * [Feature comparison of supported hardware](wiki/supported-hardware---feature-table)
 
+* [Note on Spektrum TX compatibility] (wiki/Note-on-Spektrum-transmitter-compatibility-(DX8-DX9-etc.))
+
 Important Warnings!!!
 ---------------------
 
