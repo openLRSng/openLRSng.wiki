@@ -13,7 +13,7 @@ There are three bind modes:
 <dt>Release button after 1st beep ( hold for &lt; 5 seconds )</dt>
 <dd>Regular bind mode.</dd>
 
-<dt>Release button while beeping rapidlt ( hold for 5 - 10 seconds )</dt>
+<dt>Release button while beeping rapidly ( hold for 5 - 10 seconds )</dt>
 <dd>Randomize the TX unique code and hop channels. This makes your TX unique but keeps settings related to telemetry etc.</dd>
 
 <dt>Release button while TX is beeping constantly ( hold for 10+ seconds )</dt>
