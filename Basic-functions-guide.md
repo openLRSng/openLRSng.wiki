@@ -16,7 +16,7 @@ There are three bind modes:
 <dt>Release button while beeping rapidly ( hold for 5 - 10 seconds )</dt>
 <dd>Randomize the TX unique code and hop channels. This makes your TX unique but keeps settings related to telemetry etc.</dd>
 
-<dt>Release button while TX is beeping constantly ( hold for 10+ seconds )</dt>
+<dt>Release button while TX is emitting solid tone ( hold for 10+ seconds )</dt>
 <dd>Switches the active profile. There are four profile slots and the active profile is indicated by the short beeps on startup.</dd>
 </dl>
 
