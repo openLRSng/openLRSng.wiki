@@ -91,6 +91,6 @@ The high-frequency signal above can be filtered to produce an analogue signal. O
 ![Analogue RSSI filter circuit](http://openlrsng.github.io/images/AnalogueRSSIfilter.jpg)
 ### LBEEP Audio Beep mode
 This will output a beep on a lost radio packet that continues until a valid packet is received. This output can be connected directly to the audio input of a video transmitter. Thus, instant audio feedback of the radio link quality is enabled.
-![LBEEP circuit](http://openlrsng.github.io/images/LBEEP circuit.jpg)
+!Using LBEEP (link loss beep over FPV audio)](wiki/Using-the-LBEEP-feature)
 ### RSSI Injection
 A RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD with 50kHz servo-pwm. Note that this injection will replace that servo channel, or you can map this to an additional RC channel when in 8- or 12-channel mode, so RSSI will be on channel 9 or 13 and not overwrite a PPM channel you are using.
