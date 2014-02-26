@@ -4,3 +4,7 @@ We have contacted Spektrum representative to get details on how the trainer sign
 
 That said we are workking on resolving the issues with the affected transmitter so you can continue using the gear you have.
 
+The schematic below has been tested on DX8 and DX9 and works. Please let us know if it works for you too!
+
+![spektrum ppm schematic](https://raw.github.com/openLRSng/openlrsng.github.com/master/images/spekdx8.png)
+
