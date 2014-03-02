@@ -3,15 +3,15 @@ As all openLRS receivers are capable of transmission they can be used as 100mW t
 ### Connections
 9ch modules (Hawkeye/Flytron/OrangeRX)
 
-    output1 - passive buzzer (~speaker, multi freq support)
-    output2 - unused
-    output3 - active buzzer (single freq)
-    output4 - bind button (between signal and ground)
-    output5 - PPM input
-    output6 - RED led (between signal and ground, duplicates onboard LED)
-    output7 - GREEN led (between signal and ground, duplicates onboard LED)
-    output8 - unused
-    output9 - unused
+    output1(rssi) - passive buzzer (~speaker, multi freq support)
+    output2(ch1)  - unused
+    output3(ch2)  - active buzzer (single freq)
+    output4(ch3)  - bind button (between signal and ground)
+    output5(ch4)  - PPM input
+    output6(ch5)  - RED led (between signal and ground, duplicates onboard LED)
+    output7(ch6)  - GREEN led (between signal and ground, duplicates onboard LED)
+    output8(ch7)  - unused
+    output9(ch8) - unused
 
 4/6ch modules (DTF-UHF)
 
