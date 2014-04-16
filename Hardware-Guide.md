@@ -37,3 +37,9 @@ Hawkeye / Hobbyking / Flytron 9-channel
 ![Hawkeye RX](http://openlrsng.github.io/images/Hawkeye9ch.png)
 
 ![HK rx](http://openlrsng.github.io/images/hk.png)
+
+Note on Hawkeye 6ch/9ch ICSP pins
+---------------------------------
+Hawkeye 6ch/9ch receivers have non-standard ICSP pinout.
+
+![Hawkeye ICSP](https://raw.githubusercontent.com/openLRSng/openlrsng.github.com/master/images/hawkeye-6ch-9ch-isp.jpg)
