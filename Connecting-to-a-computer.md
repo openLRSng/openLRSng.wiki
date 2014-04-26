@@ -33,3 +33,8 @@ Drivers
 **_CP2102:_** [Manufacturer's driver download page](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx)
 
 _**FTDI:**_ [Manufacturer's driver download page](http://www.ftdichip.com/Drivers/VCP.htm)
+
+Note: JR and Futaba modules (Non-Deluxe)
+----------------------------------------
+
+These transmitters need to be powered by your radio, as the power supplies on board don't like being powered with your USB-Serial adapter. These modules should be plugged into your radio and the radio switched on in order to program them. For OrangeRX modules it's common to cut a hole in the outer plate exposing the programming pins, so you don't have to unscrew the plate every time.
