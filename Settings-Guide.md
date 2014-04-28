@@ -27,7 +27,7 @@ These settings are set on the transmitter and sent to the receiver during bind. 
 <dt>Operating frequency</dt>
 <dd>The lowest frequency of the frequency range you are transmitting.</dd>
 <dt>RF Power</dt>
-<dd>The output power setting of the transmitter. 0 is the lowest and 7 is the highest. The receiver will use the same power setting if telemetry is enabled.</dd>
+<dd>The output power setting of the transmitter. 0 is the lowest and 7 is the highest. The receiver will use the same power setting if telemetry is enabled. 1W hardware should not be set to a value lower than 5. Power output does not change linearly with this setting.</dd>
 <dt>Channel spacing</dt>
 <dd>The amount of frequency between each channel.</dd>
 <dt>Serial baudrate</dt>
