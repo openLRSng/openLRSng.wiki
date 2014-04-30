@@ -17,3 +17,14 @@ Ports, see above.
 This varies a bit but 5 = ~500mW, 6 = ~600mW,  7= ~800mW. It is not recommended to use powerlevels 0-4 as they may be unreliable on 1W modules.
 ### What is the advised way to power the Tx unit : is it sufficient to have the three "GND-BATT-PPM" wire connected to the Taranis external connector or not ?
 Yes, Taranis is able to give adequate power to the unit. The unit has internal DCDC converter and may consume upto around 3W (telemetry off, max power). This is about 250mA at 12V.
+
+## HawkEye 6ch RX
+### What is the purpose of the provided jumper
+The jumper is provided for convinience and may be used to to short ch1-ch2 to enable forced bind, or ch3-ch4 to enable 'spectrum analyzer mode'. By default it is plugged on two GND pins and may be left there or removed.
+### What is the RSSI & PWM pin voltage and range ? Is it an analog signal or a PWM rssi ?
+The CH3/RSSI pin can be configured to various modes
+* PWM RSSI (8kHz 0-100% dutycycle) can be converted to 0-3.3V analog by enabling the onboard filter.
+* LBEEP this is a special mode in which audible signal is output from the pin when packets are lost, this can be directly or via simple circuit be connected to FPV vTX
+* normal channel output, any servo channel can be configured (RSSI as servo PWM can be achieved using the 'RSSI injection feaature')
+### Is the schematic available
+Directly no, however it is based on DTFUHF 6ch https://github.com/DTFUHF/DTFUHF-6ch
