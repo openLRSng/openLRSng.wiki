@@ -20,18 +20,20 @@
 |}
 == Receiver hardware ==
 {|
-! Name !! Hardware type(no) !! output power (unmodified) !! integrated RF lowpass filter !! max PWM outputs !! improved power filtering !! size
+! Name !! Hardware type(no) !! output power (unmodified) !! integrated RF lowpass filter !! max PWM outputs !! improved power filtering !! USB !! size
 |-
-|OrangeRX 9ch RX || 3 || 1.2-100mW || - || 13 || no || 51x28x16mm 10.0g
+|OrangeRX 9ch RX || 3 || 1.2-100mW || - || 13 || no || - || 51x28x16mm 10.0g
 |-
-|Flytron 9ch RX || 3 || 1.2-100mW || - || 13 || no || 57x27x12mm 8.4g
+|Flytron 9ch RX || 3 || 1.2-100mW || - || 13 || no || - || 57x27x12mm 8.4g
 |-
-|Hawkeye 9ch RX (blue) || 3 || 1.2-100mW || - || 13 || yes || XxXxXmm 9.6g
+|Hawkeye 9ch RX (blue) || 3 || 1.2-100mW || - || 13 || yes || - || XxXxXmm 9.6g
 |-
-|Hawkeye 9ch RX (black) || 3 || 1.2-100mW || 490MHz || 13 || yes || XxXxXmm 9.6g
+|Hawkeye 9ch RX (black) || 3 || 1.2-100mW || 490MHz || 13 || yes || - || XxXxXmm 9.6g
 |-
-|Hawkeye/DTFUHF 6(/4)ch || 5 || 1.2-100mW || 490MHz || 8 || yes || 55x20x8mm 7.0g
+|Hawkeye/DTFUHF 6(/4)ch || 5 || 1.2-100mW || 490MHz || 8 || yes || - || 55x20x8mm 7.0g
 |-
-|Hawkeye/DTFUHF 8ch USB || 5 || 1.2-100mW || 490MHz || 8 || yes || 57x25x8mm 9.7g
+|Hawkeye/DTFUHF 8ch USB || 5 || 1.2-100mW || 490MHz || 8 || yes || yes || 57x25x8mm 9.7g
+|-
+|Hawkeye/DTFUHF 1W RX || 5 || ~800mW || 490MHz || 8 || yes || yes || 57x28x8mm 15g
 |}
 All receivers support 2 x analog input / I2C / telemetry serial port / up to 16ch PPM
