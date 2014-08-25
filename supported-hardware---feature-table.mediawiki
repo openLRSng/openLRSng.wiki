@@ -35,5 +35,9 @@
 |Hawkeye/DTFUHF 8ch USB || 5 || 1.2-100mW || 490MHz || 8 || yes || yes || 57x25x8mm 9.7g
 |-
 |Hawkeye/DTFUHF 1W RX || 5 || ~800mW || 490MHz || 8 || yes || yes || 57x28x8mm 15g
+|-
+|Brotronics PowerTowerRX || 7 || 100mW || 490MHz || tbd || yes || yes || tbd
+|-
+|OpenLRSng MicroRX || 8 || 100mW || 490MHz || 3 || yes || yes || 22x22x8mm 5g
 |}
 All receivers support 2 x analog input / I2C / telemetry serial port / up to 16ch PPM
