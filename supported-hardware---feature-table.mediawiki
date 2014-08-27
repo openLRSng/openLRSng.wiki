@@ -38,6 +38,9 @@
 |-
 |Brotronics PowerTowerRX || 7 || 100mW || 490MHz || tbd || yes || yes || tbd
 |-
-|OpenLRSng MicroRX || 8 || 100mW || 490MHz || 3 || yes || yes || 22x22x8mm 5g
+|OpenLRSng MicroRX || 8 || 100mW || 490MHz || 5 || yes || - || 22x22x8mm 5g
+|-
+|OrangeRX/Flytron TX || 2 || -400mW || - || 7 || ? || - || tbd.
 |}
+
 All receivers support 2 x analog input / I2C / telemetry serial port / up to 16ch PPM
