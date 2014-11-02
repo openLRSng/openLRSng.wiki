@@ -18,7 +18,7 @@
 |-
 |Hawkeye 9ch RX (black) || 3 || yes || 1.2-100mW || 490MHz || no || http://www.hobbiesfly.com/transmitter-receiver/hawkeye-9-channel-long-range-receiver.html
 |-
-|Hawkeye/DTFUHF 6(/4)ch || 5 || yes || 1.2-100mW || 490MHz || no
+|Hawkeye/DTFUHF 6(/4)ch || 5 || yes || 1.2-100mW || 490MHz || no || http://www.hobbiesfly.com/transmitter-receiver/dtf-uhf-6-channel-long-range-receiver.html
 |}
 == Receiver hardware ==
 {|
@@ -32,11 +32,11 @@
 |-
 |Hawkeye 9ch RX (black) || 3 || 1.2-100mW || 490MHz || 13 || yes || - || XxXxXmm 9.6g || http://www.hobbiesfly.com/transmitter-receiver/hawkeye-9-channel-long-range-receiver.html
 |-
-|Hawkeye/DTFUHF 6(/4)ch || 5 || 1.2-100mW || 490MHz || 8 || yes || - || 55x20x8mm 7.0g
+|Hawkeye/DTFUHF 6(/4)ch || 5 || 1.2-100mW || 490MHz || 8 || yes || - || 55x20x8mm 7.0g || http://www.hobbiesfly.com/transmitter-receiver/dtf-uhf-6-channel-long-range-receiver.html
 |-
-|Hawkeye/DTFUHF 8ch USB || 5 || 1.2-100mW || 490MHz || 8 || yes || yes || 57x25x8mm 9.7g
+|Hawkeye/DTFUHF miniRX || 5 || 1.2-100mW || 490MHz || 8 || yes || yes || 57x25x8mm 9.7g || http://www.hobbiesfly.com/transmitter-receiver/dtf-uhf-minirx-long-range-receiver.html
 |-
-|Hawkeye/DTFUHF 1W RX || 5 || ~800mW || 490MHz || 8 || yes || yes || 57x28x8mm 15g
+|Hawkeye/DTFUHF 1W RX || 5 || ~800mW || 490MHz || 8 || yes || yes || 57x28x8mm 15g || http://www.hobbiesfly.com/transmitter-receiver/dtf-uhf-1watt-long-range-receiver.html
 |-
 |Brotronics PowerTowerRX || 7 || 100mW || 490MHz || tbd || yes || yes || tbd
 |-
