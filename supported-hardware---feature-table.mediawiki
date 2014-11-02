@@ -4,6 +4,8 @@
 |-
 |Hawkeye openLRSng (JR/Futaba) || 4 || yes || 400-800mW || - || no
 |-
+|Hawkeye DTFUHF deluxe JR || 4 || yes || 400-800mW || 490MHZ || yes
+|-
 |Hawkeye/DTFUHF deluxe TX || 6 || yes || 400-800mW || 490MHz || yes
 |-
 |OrangeRX openLRS / Flytron M2 (100mW) || 2 || no || 1.2-100mW || - || no
