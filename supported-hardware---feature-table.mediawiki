@@ -1,12 +1,12 @@
 == Transmitter hardware ==
 {|
-! Name !! Hardware type(no) !! PPM input by timer !! output power (unmodified) !! integrated RF lowpass filter !! integrated USB
+! Name !! Hardware type(no) !! PPM input by timer !! output power (unmodified) !! integrated RF lowpass filter !! integrated USB !! link
 |-
-|Hawkeye openLRSng (JR/Futaba) || 4 || yes || 400-800mW || - || no
+|Hawkeye openLRSng (JR/Futaba) || 4 || yes || 400-800mW || - || no || http://www.hobbiesfly.com/transmitter-receiver/hawkeye-openlrs-uhf-system-jr-turnigy-taranis-compatible.html
 |-
-|Hawkeye DTFUHF deluxe JR || 4 || yes || 400-800mW || 490MHZ || yes
+|Hawkeye DTFUHF deluxe JR || 4 || yes || 400-800mW || 490MHZ || yes || http://www.hobbiesfly.com/transmitter-receiver/dtf-uhf-deluxetx-taranis-jr-turnigy-compatible.html
 |-
-|Hawkeye/DTFUHF deluxe TX || 6 || yes || 400-800mW || 490MHz || yes
+|Hawkeye/DTFUHF deluxe TX || 6 || yes || 400-800mW || 490MHz || yes || http://www.hobbiesfly.com/transmitter-receiver/dtf-uhf-deluxetx-transmitter.html
 |-
 |OrangeRX openLRS / Flytron M2 (100mW) || 2 || no || 1.2-100mW || - || no
 |-
@@ -14,9 +14,9 @@
 |-
 |OrangeRX/Flytron 9ch RX || 3 || yes || 1.2-100mW || - || no
 |-
-|Hawkeye 9ch RX (blue) || 3 || yes || 1.2-100mW || - || no
+|Hawkeye 9ch RX (blue) || 3 || yes || 1.2-100mW || - || no || http://www.hobbiesfly.com/transmitter-receiver/hawkeye-9-channel-receiver.html
 |-
-|Hawkeye 9ch RX (black) || 3 || yes || 1.2-100mW || 490MHz || no
+|Hawkeye 9ch RX (black) || 3 || yes || 1.2-100mW || 490MHz || no || http://www.hobbiesfly.com/transmitter-receiver/hawkeye-9-channel-long-range-receiver.html
 |-
 |Hawkeye/DTFUHF 6(/4)ch || 5 || yes || 1.2-100mW || 490MHz || no
 |}
@@ -28,9 +28,9 @@
 |-
 |Flytron 9ch RX || 3 || 1.2-100mW || - || 13 || no || - || 57x27x12mm 8.4g
 |-
-|Hawkeye 9ch RX (blue) || 3 || 1.2-100mW || - || 13 || yes || - || XxXxXmm 9.6g
+|Hawkeye 9ch RX (blue) || 3 || 1.2-100mW || - || 13 || yes || - || XxXxXmm 9.6g ||  http://www.hobbiesfly.com/transmitter-receiver/hawkeye-9-channel-receiver.html
 |-
-|Hawkeye 9ch RX (black) || 3 || 1.2-100mW || 490MHz || 13 || yes || - || XxXxXmm 9.6g
+|Hawkeye 9ch RX (black) || 3 || 1.2-100mW || 490MHz || 13 || yes || - || XxXxXmm 9.6g || http://www.hobbiesfly.com/transmitter-receiver/hawkeye-9-channel-long-range-receiver.html
 |-
 |Hawkeye/DTFUHF 6(/4)ch || 5 || 1.2-100mW || 490MHz || 8 || yes || - || 55x20x8mm 7.0g
 |-
