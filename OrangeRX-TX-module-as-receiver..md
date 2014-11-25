@@ -15,3 +15,5 @@ This page will show how to use 1W OrangeRX TX as receiver allowing ~500mW teleme
 6. RXD pin (serial RX)
 
 7. TXD pin (serial TX, SUMD, SPEKSAT, SBUS)
+
+![OrangeRX TX as RX](https://github.com/openLRSng/openlrsng.github.com/raw/master/images/orange_tx_ppmout.jpg)
