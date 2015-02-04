@@ -44,7 +44,7 @@
 |-
 |OpenLRSng MicroRX || 8 || 100mW || 490MHz || 5 || yes || - || 22x22x8mm 5g
 |-
-|Brotronics BroversityRX || 9 || 100mW || 490MHz || tbd || yes || yes ||  || http://www.hobbiesfly.com/transmitter-receiver/brotronics-openlrsng-broversityrx.html
+|Brotronics BroversityRX || 9 || 100mW || 490MHz || tbd || yes || yes || tbd || http://www.hobbiesfly.com/transmitter-receiver/brotronics-openlrsng-broversityrx.html
 |-
 |Brotronics 4ch remix || 5 || 100mW || 490MHz || tbd || yes || - || 31x17x8 5g || http://www.hobbiesfly.com/transmitter-receiver/brotronics-4ch-remix-long-range-receiver.html
 |-
