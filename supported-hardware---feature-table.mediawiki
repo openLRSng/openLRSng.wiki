@@ -44,7 +44,7 @@
 |-
 |OpenLRSng MicroRX || 8 || 100mW || 490MHz || 5 || yes || - || 22x22x8mm 5g
 |-
-|Brotronics BroversityRX || 9 || 100mW || 490MHz || tbd || yes || yes || tbd || http://www.multirotorsuperstore.com/radio/radio-receivers/brotronics-powertowerrx-for-openlrsng.html
+|Brotronics BroversityRX || 9 || 100mW || 490MHz || tbd || yes || yes || tbd || http://www.hobbiesfly.com/transmitter-receiver/brotronics-openlrsng-broversityrx.html
 |-
 |OrangeRX/Flytron TX 100mW/1W|| 2 || 1-100mW / 400mW || - || 7 || ? || - || tbd. || https://www.hobbyking.com/hobbyking/store/__40031__OrangeRX_Open_LRS_433MHz_Transmitter_1W_compatible_with_Futaba_radio_.html
 |}
