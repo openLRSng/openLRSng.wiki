@@ -1,3 +1,7 @@
+# OBSOLETED, PLEASE UPDATE LINKS TO https://github.com/openLRSng/openLRSngWiki/wiki 
+
+
+
 * [General Hardware Information](wiki/Hardware-Guide)
 
 * [Basic functions - binding, failsafe, etc.](wiki/Basic-functions-guide)
