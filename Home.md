@@ -1,1 +1,1 @@
-# [Wiki moved to](https://github.com/openLRSng/openLRSngWiki/wiki)
+# OBSOLETED, PLEASE UPDATE LINKS TO https://github.com/openLRSng/openLRSngWiki/wiki 
